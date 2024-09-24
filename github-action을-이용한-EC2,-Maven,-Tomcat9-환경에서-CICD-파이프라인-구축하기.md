@@ -1,6 +1,11 @@
 이 글은 EC2 Ubuntu 환경에 Tomcat9을 설치하였음을 가정합니다.
 Tomcat 설치는 이전 글을 [linux tomcat9 설치과정](https://github.com/yhs99/TIL/wiki/linux-tomcat9-%EC%84%A4%EC%B9%98%EA%B3%BC%EC%A0%95) 을 보고 설치후에 봐주세요
 
+# 시스템 아키텍쳐
+![image](https://github.com/user-attachments/assets/2c890844-fd65-4fee-a19a-b1d7444a3e17)
+
+
+
 # Tomcat service 등록
 Tomcat을 서비스로 실행하려면 텍스트 편집기로 tomcat.service를 등록해야 합니다.
 ```
