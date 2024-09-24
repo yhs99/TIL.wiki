@@ -161,3 +161,9 @@ jobs:
 - SSH_PRIATE_KEY : EC2생성시 키 페어 PEM 내용을 붙여넣어줍니다.
 - EC2_USER : EC2에서 사용할 계정
 - EC2_IP : 해당 EC2의 공개IP 또는 DNS
+
+# 📍 마무리
+정말 오랜만에 Linux와 YAML 문법을 사용해봤다<br>
+ci/cd를 구축해본건 처음인데 재밌어서 8시간이 후딱 지나갔다 <br>
+학원 팀 프로젝트에서 사용할 기술스택이 다른 학원생들의 러닝커브를 생각해서 docker, jenkins같은 기술은 사용하지 않았는데, <br>
+다음에는 docker와 jenkins, nginx도 활용해볼 생각이다. ```(간단한 build와 scp인데도 16commits를 날렸다 😂)``` <br>
