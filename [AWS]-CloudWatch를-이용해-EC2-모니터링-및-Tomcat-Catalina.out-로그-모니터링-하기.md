@@ -1,5 +1,5 @@
 이전에는 github action을 이용해서 EC2의 Tomcat 서버 CI/CD를 구축하였는데 <br>
-그러면 이제 Tomcat의 Catalina.out 로그를 실시간으로 모니터링하고 EC2 CPU및 메모리 사용량을 모니터링 해보자.<br>
+그러면 이제 Tomcat의 Catalina.out 로그와 EC2 CPU및 메모리 사용량을 모니터링 해보겠습니다.<br>
 
 ![제목 없음](https://github.com/user-attachments/assets/ea1bb02d-4d8a-48a8-8b34-54ed8ec2a77c)
 완성된 모습
@@ -32,7 +32,7 @@ deb 파일을 설치해줍니다.
 ```linux
 sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-config-wizard
 ```
-우리는 설치 마법사를 이용하여 설치할 것이다.
+우리는 설치 마법사를 이용하여 설치할 예정입니다.
 ```linux
 
 ================================================================
@@ -280,10 +280,10 @@ sudo /opt/aws/amazon-cloudwatch-agent/bin/amazon-cloudwatch-agent-ctl -a fetch-c
 ```linux
 sudo systemctl status amazon-cloudwatch-agent
 ```
-Running 상태를 확인해준다.
+Running 상태를 확인해줍니다.
 
 # 4. CloudWatch DashBoard
 1. CloudWatch 서비스로 넘어와서 우측 탭의 대시보드를 선택 후 생성해줍니다.
 2. 대시보드에 원하는 위젯을 추가해줍니다.
-3. 로그 같은 경우 내가 설정한 로그 그룹 이름이 추가 되있을 것이다.
-4. 원하는 위젯을 추가하여 모니터링하자
+3. 로그 같은 경우 내가 설정한 로그 그룹 이름이 추가 되있을 거에요.
+4. 원하는 위젯을 추가하여 모니터링하기
